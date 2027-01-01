@@ -1,4 +1,4 @@
-import{r,j as s,L as d}from"./vendor-cHNNFzQY.js";import{c as n,a as g}from"./sanityClient-BENsLSch.js";import{P as x}from"./PageHero-BqzY7svO.js";import{c as h}from"./fab-16-BVSPmHZj.js";import"./index-DILOgQDt.js";const p=g(n),u=t=>p.image(t);function w(){const[t,c]=r.useState([]),[i,l]=r.useState(!0);r.useEffect(()=>{n.fetch(`*[_type == "post"] | order(date desc){
+import{r,j as s,L as d}from"./vendor-cHNNFzQY.js";import{c as n,a as g}from"./sanityClient-7Pso4ZYc.js";import{P as x}from"./PageHero-BqzY7svO.js";import{c as h}from"./fab-16-BVSPmHZj.js";import"./index-CDoC3d25.js";const p=g(n),u=t=>p.image(t);function w(){const[t,c]=r.useState([]),[i,l]=r.useState(!0);r.useEffect(()=>{n.fetch(`*[_type == "post"] | order(date desc){
           _id,
           title,
           "slug": slug.current,
